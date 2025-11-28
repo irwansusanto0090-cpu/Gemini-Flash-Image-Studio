@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Flash Image Studio",
+  "description": "A professional image generation and editing suite powered by Google's gemini-2.5-flash-image model.",
+  "requestFramePermissions": []
+}
